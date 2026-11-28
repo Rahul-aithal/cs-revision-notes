@@ -1,0 +1,26 @@
+/* Simple palette: one calm blue accent, neutral everything else */
+:root {
+  --vp-c-brand-1: #2563eb;
+  --vp-c-brand-2: #1d4ed8;
+  --vp-c-brand-3: #2563eb;
+  --vp-c-brand-soft: rgba(37, 99, 235, 0.12);
+
+  /* Plain hero title, no gradient */
+  --vp-home-hero-name-color: var(--vp-c-text-1);
+}
+
+.dark {
+  --vp-c-brand-1: #60a5fa;
+  --vp-c-brand-2: #3b82f6;
+  --vp-c-brand-3: #2563eb;
+  --vp-c-brand-soft: rgba(96, 165, 250, 0.14);
+}
+
+/* Full-width tables on desktop; on phones keep VitePress's sideways scrolling */
+@media (min-width: 960px) {
+  .vp-doc table { display: table; width: 100%; }
+}
+
+/* Readable bold */
+.vp-doc strong { color: var(--vp-c-text-1); }
+.vp-doc hr { margin: 2.5rem 0; }

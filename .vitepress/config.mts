@@ -5,11 +5,13 @@ const subjects = [
   { text: 'Operating Systems', link: '/02_OS_Revision' },
   { text: 'Computer Networks', link: '/03_Computer_Networks_Revision' },
   { text: 'Crypto & Network Security', link: '/04_Crypto_Network_Security_Revision' },
+  { text: 'DSA', link: '/06_DSA_Revision' },
+  { text: 'Java 17', link: '/07_Java17_Revision' },
 ]
 
 export default defineConfig({
   title: 'Preps',
-  description: 'MCQ revision notes: DBMS, OS, Computer Networks, Cryptography & Network Security',
+  description: 'MCQ revision notes: DBMS, OS, Computer Networks, Cryptography & Network Security, DSA, Java 17',
   // GitHub Pages project sites live at /<repo>/ — the deploy workflow sets BASE.
   base: process.env.BASE || '/',
   cleanUrls: true,
